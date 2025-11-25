@@ -1,0 +1,30 @@
+{
+  "automation_request": {
+    "request_id": "req-national-001",
+    "source_service": "Service_A",
+    "priority": "high",
+    "requested_at": "2024-01-15T14:30:00Z"
+  },
+  "automation_parameters": {
+    "extraction_type": "policy_data",
+    "credentials": {
+      "sales_channel_code": "encrypted_91047900000002",
+      "password": "encrypted_National@9107"
+    },
+    "policy_parameters": {
+      "policy_number": "610700312510004508",
+      "insurer_name": "National",
+      "policy_type": "auto_insurance",
+      "extraction_scope": "full_policy_details"
+    },
+    "data_points_to_extract": [
+      "policy_number",
+      "policy_status",
+      "policy_holder_name",
+      "premium_amount",
+      "policy_dates"
+    ],
+    "timeout_minutes": 30
+  }
+}
+

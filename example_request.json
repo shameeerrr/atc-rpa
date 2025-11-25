@@ -1,0 +1,25 @@
+{
+  "automation_request": {
+    "request_id": "req-12345-unique-identifier",
+    "source_service": "Service_A",
+    "priority": "high",
+    "requested_at": "2024-01-15T14:30:00Z"
+  },
+  "automation_parameters": {
+    "target_website": "https://target-data-source.com",
+    "extraction_type": "user_profiles",
+    "credentials": {
+      "username": "encrypted_username_here",
+      "password": "encrypted_password_here"
+    },
+    "data_points_to_extract": [
+      "user_information",
+      "account_details",
+      "transaction_history"
+    ],
+    "pagination_handling": "auto",
+    "max_records": 1000,
+    "timeout_minutes": 30
+  }
+}
+
